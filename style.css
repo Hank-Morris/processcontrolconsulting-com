@@ -1,44 +1,236 @@
-/* Base Styles */
+/* Base Styles & Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
   margin: 0;
   padding: 0;
   background-color: #f5f7fa;
-  color: #333;
+  color: #374151;
+  line-height: 1.6;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
-/* Header */
-header {
+h1, h2, h3 {
+  color: #1f2937;
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Hero Header */
+.hero {
   background-color: #1f2937;
-  color: white;
-  padding: 1rem 2rem;
+  color: #f9fafb;
+  padding: 3.5rem 1.5rem;
   text-align: center;
+}
+
+.hero-inner {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.logo {
+  background: #e9e7e2;
+  border-radius: 10px;
+  padding: 6px;
+  max-width: 110px;
+  height: auto;
+  display: inline-block;
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 2.25rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.hero .tagline {
+  font-size: 1.15rem;
+  color: #e5e7eb;
+  margin: 0 auto 0.75rem;
+  max-width: 640px;
+}
+
+.hero .location {
+  font-size: 0.95rem;
+  color: #9ca3af;
+  margin: 0 0 1.75rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+  text-decoration: none;
+  transform: translateY(-1px);
 }
 
 /* Main Content */
 main {
   flex: 1;
+  padding: 2.5rem 0;
+}
+
+.section {
+  padding: 2rem 0;
+}
+
+.section h2 {
+  font-size: 1.65rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+/* Context / Story Card */
+.story-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.story-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Capabilities Grid */
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.65rem;
+  color: #1f2937;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #374151;
+}
+
+/* Security Callout */
+.security-callout {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  padding: 1.75rem;
+}
+
+.security-callout h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+}
+
+.security-callout ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.security-callout li {
+  margin-bottom: 0.4rem;
+}
+
+/* Contact CTA Section */
+.contact-section {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
   padding: 2rem;
   text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.contact-section h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact-section p {
+  max-width: 600px;
+  margin: 0 auto 1.25rem;
+}
+
+.contact-email {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
 }
 
 /* Footer */
 footer {
-  background-color: #e5e7eb;
-  color: #333;
+  background-color: #1f2937;
+  color: #d1d5db;
   font-size: 0.9rem;
-  padding: 1rem 2rem;
+  padding: 1.5rem;
   text-align: center;
+  margin-top: auto;
 }
 
-/* Logo */
-.logo {
-  display: block;
-  max-width: 200px;
-  height: auto;
-  margin: 1rem auto;
-}
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 2.5rem 1.25rem;
+  }
 
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+}
