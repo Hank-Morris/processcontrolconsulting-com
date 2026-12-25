@@ -22,10 +22,10 @@
       <h2 id="why-context-matters">Why Context Matters</h2>
       <div class="story-card">
         <p>
-          Raw plant SQL databases and historians were built for control engineers, not general-purpose AI. In a mineral processing plant, for example, daily washdowns leave <code>NULL</code> sensor dropouts in the logs, and weighing terminals record both gross and net weights under cryptic column names. Pointing a naive AI tool directly at those raw tables leads to hallucinated averages, miscalculated tonnage, and answers plant managers cannot trust.
+          What a software vendor or AI cannot figure out on its own is the human-to-machine translation layer. Over decades of shifting engineering standards, a single plant ends up with <code>10.50_1_LT2</code> sitting right next to <code>TK204_LVL_PV</code> and <code>MixTank_Level</code>—none of it broken, just human history—and nowhere in the database does it say that <code>10.50_1_LT2</code> is the <strong>Pre-feed Mixing Tank</strong>. That mapping only lives in old P&amp;IDs, wiring diagrams, and the heads of experienced operators and controls engineers.
         </p>
         <p>
-          By isolating historical plant data behind clean, read-only SQL views—where deterministic math, unit conversions, and edge-case rules are handled in SQL rather than guessed by an LLM—30 years of OT context turns messy legacy logs into reliable, auditable answers.
+          I walk the plant to turn that tribal knowledge into a clean, AI-friendly data dictionary—while isolating legacy logs behind read-only SQL views—so both humans and AI get answers they can actually trust.
         </p>
       </div>
     </section>
@@ -58,7 +58,7 @@
       <div class="security-callout">
         <h2 id="security-philosophy">Security &amp; Engineering Philosophy</h2>
         <p>
-          Industrial AI should never touch live control loops or guess at arithmetic. Every engagement is built around strict OT/IT discipline:
+          Industrial AI should never touch live control loops or guess at arithmetic. I build every engagement around strict OT/IT discipline:
         </p>
         <ul>
           <li><strong>Strict Read-Only Access:</strong> Connections are enforced at the database layer (<code>mode=ro</code> / isolated views) with zero write capability.</li>
@@ -72,7 +72,7 @@
       <div class="contact-section">
         <h2 id="contact">Get in Touch</h2>
         <p>
-          Available for selective automation projects, legacy PLC migrations, or a focused read-only data pilot. Reach out directly to discuss your plant's systems and goals.
+          I'm available for selective automation projects, legacy PLC migrations, or a focused read-only data pilot. Reach out directly to discuss your plant's systems and goals.
         </p>
         <a href="mailto:hank.morris@processcontrolconsulting.com" class="btn">Email Hank Morris</a>
         <p class="contact-email">
