@@ -2,56 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Process Control Consulting</title>
-  <link rel="stylesheet" href="style.css">
-  <style>
-    body {
-      font-family: sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f5f7fa;
-      color: #333;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      text-align: center;
-    }
-    header {
-      background-color: #1f2937;
-      color: white;
-      width: 100%;
-      padding: 1rem;
-    }
-    main {
-      padding: 2rem;
-    }
-    footer {
-      margin-top: auto;
-      padding: 1rem;
-      background: #e5e7eb;
-      font-size: 0.9rem;
-      width: 100%;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Process Control Consulting | Industrial Automation &amp; Safe AI Data Layers</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <img src="logo-placeholder.png" alt="Company Logo" class="logo" >
-    <h1>Process Control Consulting</h1>
+  <header class="hero">
+    <div class="hero-inner">
+      <img src="logo-placeholder.png" alt="Process Control Consulting Logo" class="logo" />
+      <h1>Process Control Consulting</h1>
+      <p class="tagline">30 Years of Industrial Automation, Process Control &amp; Safe, Read-Only AI Data Layers</p>
+      <p class="location">Vancouver, WA &middot; Portland Metro Area</p>
+      <a href="mailto:hank.morris@processcontrolconsulting.com" class="btn">Email Hank Morris</a>
+    </div>
   </header>
-  <main>
-    <p>Welcome to our official website.</p>
-    <p>We specialize in industrial automation, PLC programming, and HMI design.</p>
-    <p>This site is currently under construction — check back soon!</p>
+
+  <main class="container">
+    <section class="section" aria-labelledby="why-context-matters">
+      <h2 id="why-context-matters">Why Context Matters</h2>
+      <div class="story-card">
+        <p>
+          Raw plant SQL databases and historians were built for control engineers, not general-purpose AI. In a mineral processing plant, for example, daily washdowns leave <code>NULL</code> sensor dropouts in the logs, and weighing terminals record both gross and net weights under cryptic column names. Pointing a naive AI tool directly at those raw tables leads to hallucinated averages, miscalculated tonnage, and answers plant managers cannot trust.
+        </p>
+        <p>
+          By isolating historical plant data behind clean, read-only SQL views—where deterministic math, unit conversions, and edge-case rules are handled in SQL rather than guessed by an LLM—30 years of OT context turns messy legacy logs into reliable, auditable answers.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="core-capabilities">
+      <h2 id="core-capabilities">Core Capabilities</h2>
+      <div class="capabilities-grid">
+        <article class="card">
+          <h3>Modicon &amp; Legacy PLC Migrations</h3>
+          <p>
+            Upgrading aging Quantum, LL984, and legacy control systems to modern platforms (M580, Modbus TCP, SCADA/HMI) with minimal downtime.
+          </p>
+        </article>
+        <article class="card">
+          <h3>SQL &amp; Historian Contextualization</h3>
+          <p>
+            Building clean, documented semantic layers and read-only SQL views over legacy lading logs, weighing terminals, and plant historians.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Safe, Read-Only AI (MCP) Pilots</h3>
+          <p>
+            Delivering offline, natural-language Q&amp;A front ends over historical plant data—giving plant managers verified answers in seconds with zero risk to live production.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="security-philosophy">
+      <div class="security-callout">
+        <h2 id="security-philosophy">Security &amp; Engineering Philosophy</h2>
+        <p>
+          Industrial AI should never touch live control loops or guess at arithmetic. Every engagement is built around strict OT/IT discipline:
+        </p>
+        <ul>
+          <li><strong>Strict Read-Only Access:</strong> Connections are enforced at the database layer (<code>mode=ro</code> / isolated views) with zero write capability.</li>
+          <li><strong>Deterministic Math in SQL:</strong> Aggregations, tare calculations, and downtime filters are computed deterministically in SQL—never guessed by an LLM.</li>
+          <li><strong>OT/IT Boundary Respect:</strong> Architectures respect Purdue Level 3.5 / DMZ boundaries so production networks remain isolated and protected.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact">
+      <div class="contact-section">
+        <h2 id="contact">Get in Touch</h2>
+        <p>
+          Available for selective automation projects, legacy PLC migrations, or a focused read-only data pilot. Reach out directly to discuss your plant's systems and goals.
+        </p>
+        <a href="mailto:hank.morris@processcontrolconsulting.com" class="btn">Email Hank Morris</a>
+        <p class="contact-email">
+          <a href="mailto:hank.morris@processcontrolconsulting.com">hank.morris@processcontrolconsulting.com</a>
+        </p>
+      </div>
+    </section>
   </main>
+
   <footer>
-    &copy; <span id="year"></span> Process Control Consulting. All rights reserved.
+    <p>&copy; <span id="year"></span> Process Control Consulting. All rights reserved.</p>
   </footer>
+
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
